@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dr. Favezy, Prince of BNB</title>
+<meta name="description" content="The comeback, Totakeke, $NATIVE and the community.">
+<meta property="og:title" content="Dr. Favezy, Prince of BNB">
+<meta property="og:description" content="The comeback, Totakeke, $NATIVE and the community.">
+<meta property="og:url" content="https://YOUR-SITE.vercel.app/">
+<meta property="og:image" content="https://YOUR-SITE.vercel.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090d18;--card:#111829;--text:#e6ebf5;--mute:#9aa7c0;--blue:#6f93d6;--deep:#1d3565;--line:#243150}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{color:var(--text);font:400 1.05rem/1.8 Sora,system-ui,sans-serif;background:linear-gradient(180deg,#152750,var(--bg) 700px) var(--bg) no-repeat;padding-bottom:96px}
+a{color:var(--blue);text-underline-offset:4px}
+.w{max-width:900px;margin:auto;padding:0 20px}
+header{text-align:center;padding:56px 0 24px}
+.avi{width:160px;height:160px;margin:0 auto 24px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--blue),var(--deep));position:relative;display:grid;place-items:center;font:800 3rem Sora,sans-serif;overflow:hidden}
+.avi img{position:absolute;inset:4px;width:152px;height:152px;border-radius:50%;object-fit:cover}
+h1{font-size:clamp(2.8rem,13vw,6rem);line-height:1;letter-spacing:-.04em}
+header p{color:var(--mute);margin:16px auto 0;max-width:34ch}
+.handles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.handles a,.tabs button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:10px 18px;text-decoration:none;font:600 .9rem Sora,sans-serif;color:var(--text)}
+h2{font-size:clamp(1.9rem,7vw,2.8rem);line-height:1.15;margin:0 0 24px}
+section{padding-top:80px}
+h3{font-size:1.25rem;margin-bottom:8px}
+p+p{margin-top:16px}
+.card{background:linear-gradient(150deg,#17233f,var(--card) 60%);border:1px solid var(--line);border-radius:20px;padding:24px;margin-bottom:16px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair .card{margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.tabs button{cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+.tag{color:var(--blue);font-size:.9rem;margin-bottom:12px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}
+.facts div{border:1px solid var(--line);border-radius:14px;padding:14px;font-size:.9rem;color:var(--mute)}
+.facts b{display:block;color:var(--text);font-size:1.15rem}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));display:flex;width:min(420px,94vw);background:#141d33f2;border:1px solid var(--line);border-radius:99px;padding:6px;z-index:3}
+nav a{flex:1;text-align:center;text-decoration:none;color:var(--text);padding:10px 0;font-size:.9rem}
+footer{text-align:center;color:var(--mute);font-size:.9rem;padding-top:80px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(max-width:640px){.pair{grid-template-columns:1fr}}
+.line{border-left:3px solid var(--blue);margin-top:24px}
+details{padding:14px 0 14px 20px;cursor:pointer}
+summary{font-weight:600;font-size:1.2rem}
+summary small{display:block;color:var(--mute);font-weight:400;font-size:.8rem}
+details.low{margin-left:32px;border-left:3px solid #4a5570;color:var(--mute)}
+details[open]{background:linear-gradient(90deg,var(--deep),transparent)}
+.ch{margin-bottom:40px}
+.ch img{display:block;max-width:100%;margin-top:16px;border-radius:14px;border:1px solid var(--line)}
+.line.anim{position:relative;border-left-color:transparent}
+.line.anim::before{content:"";position:absolute;left:-3px;top:0;bottom:0;width:3px;background:var(--blue);transform:scaleY(0);transform-origin:top}
+.line.anim details{opacity:0}
+.line.play::before{animation:draw 4.6s linear forwards}
+.line.play details{animation:show .6s ease forwards;animation-delay:var(--d)}
+@keyframes draw{to{transform:scaleY(1)}}
+@keyframes show{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:left;z-index:4}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:340px;margin:24px auto}
+.board button{aspect-ratio:1;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--text);font:800 2.6rem Sora,sans-serif;cursor:pointer}
+.board button.o{color:var(--blue)}
+.board button.win{background:var(--deep);border-color:var(--blue)}
+.board button:not(:empty){animation:pop .25s ease}
+#msg,#score{text-align:center}
+#again{border:0;border-radius:99px;padding:10px 24px;background:var(--blue);color:var(--bg);font:600 1rem Sora,sans-serif;cursor:pointer}
+@keyframes pop{from{transform:scale(.7)}}
+@media(prefers-reduced-motion:no-preference){
+.rise{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.rise.in{opacity:1;transform:none}
+.avi{animation:glow 4s ease-in-out infinite}
+.handles a:active,.tabs button:active{transform:scale(.95)}
+article.card:not([hidden]){animation:show .4s ease}
+}
+@keyframes glow{50%{box-shadow:0 0 40px #6f93d666}}
+nav a{white-space:nowrap}
+@media(max-width:420px){nav{width:96vw}nav a{font-size:.75rem}}
+</style>
+</head>
+<body>
+<div class="w">
+<header id="top">
+<div class="avi">DF<img src="avatar.jpg" alt="Favezy’s profile picture" onerror="this.remove()"></div>
+<h1>Dr. Favezy</h1>
+<p>Prince of BNB. Doctor, trader and CTO Lead on $NATIVE.</p>
+<div class="handles">
+<a href="https://x.com/favezy">X @favezy</a>
+<a href="https://t.me/favezyjournal">Telegram @favezyjournal</a>
+<a href="https://pump.fun/u/favezy">Pump.fun favezy</a>
+<a href="https://www.snapchat.com/add/favezy1">Snap favezy1</a>
+<a href="https://x.com/nativecto">@nativecto</a>
+</div>
+</header>
+
+<section id="about"><h2>About Favezy</h2>
+<p>Favezy is a doctor as well as a trader. He keeps it real, gives back and stays close to BNB Chain.</p>
+<p>He says he finished 5th in the world at international olympiads and came 1st in Cowbellpedia. <a href="https://x.com/favezy/status/2133723882175504777">Read it on X</a></p>
+<p>He started on spot and futures in 2018, then found memes. In early 2021, 50k NGN became 6M NGN. Then the bear market took 95% of his portfolio.</p>
+<p>He rebuilt from scratch. TST changed his life, Totakeke followed, and in his words he has been eating real good since. <a href="https://x.com/favezy/status/2134444380677177779">His recap</a></p></section>
+
+<section id="comeback"><h2>The comeback</h2>
+<p>Tap a stop to jump to its story. <a href="https://x.com/favezy/status/2134444380677177779">Read his recap on X</a></p>
+<div class="line"><details><summary><small>2018</small>The start</summary><p>Spot and futures. It never fully clicked.</p></details><details><summary><small>Early 2021</small>50k to 6M NGN</summary><p>His first big meme win.</p></details><details class=low><summary><small>The bear</small>Down 95%</summary><p>Almost everything gone. He rebuilt from scratch.</p></details><details><summary><small>Late 2023</small>Achi</summary><p>Co-founded it and ran it to 35M.</p></details><details><summary><small>Next</small>First CTO</summary><p>It went to 500K.</p></details><details><summary><small>Then</small>Charlie</summary><p>Five figures.</p></details><details><summary><small>Feb 2025</small>TST</summary><p>The life-changing win.</p></details><details><summary><small>2025</small>Totakeke</summary><p>His second CTO. He says it went to 15M.</p></details><details><summary><small>Now</small>$NATIVE</summary><p>CTO Lead at @nativecto.</p></details></div></section>
+<section id="totakeke"><h2>Totakeke, the full story</h2>
+<div class="ch"><h3>The pitch</h3><p>Cheems was already loved. Favezy introduced Totakeke as his twin brother and argued BNB deserved its own sibling story. <a href="https://x.com/Favezy_/status/1942946985964679307">Read it on X</a></p><img src="totakeke-1.png" alt="Post screenshot: The pitch" loading="lazy" onerror="this.remove()"></div>
+<div class="ch"><h3>The grind</h3><p>He kept at it when belief was low, messaging KOLs day after day. About two and a half months in, he said he had not shilled any other token and listed the milestones reached. <a href="https://x.com/favezy/status/1970084648500740238">Read it on X</a></p><img src="totakeke-2.png" alt="Post screenshot: The grind" loading="lazy" onerror="this.remove()"></div>
+<div class="ch"><h3>The crown</h3><p>The community voted, and Four.meme named Totakeke its Meme World Cup champion. <a href="https://x.com/four_meme_/status/1968299434112111066">Read it on X</a></p><img src="totakeke-3.png" alt="Post screenshot: The crown" loading="lazy" onerror="this.remove()"></div>
+<div class="ch"><h3>15M</h3><p>He says it went to 15M. It became the run that people connect with his name. <a href="https://x.com/favezy/status/2134444380677177779">Read it on X</a></p><img src="totakeke-4.png" alt="Post screenshot: 15M" loading="lazy" onerror="this.remove()"></div>
+</section>
+<section id="coins"><h2>The coins</h2>
+<div class="tabs" role="group" aria-label="Choose a coin"></div>
+
+<article class="card" data-coin="$NATIVE"><h3>$NATIVE</h3><p class="tag">CTO Lead</p>
+<p>BNB is the native coin of BNB Chain, so it has no contract address. When CZ was asked about a favourite meme in January 2026, he replied, “bnb, native coin, no CA.”</p>
+<p>It was a simple joke, and a very good one. The coin he pointed to was BNB itself. The timeline took the line and gave it a token people could hold: $NATIVE.</p>
+<p>That is what makes it easy to remember. The name is the joke, the joke is about the chain, and the chain is the one Favezy has tied his story to.</p>
+<p>As CTO Lead at @nativecto, he helps carry it forward. A CTO lives on its community: people posting, showing up and keeping the story going.</p>
+<div class="facts"><div><b>1 billion</b>Total supply</div><div><b>1%</b>Token tax</div><div><b>Burned</b>Liquidity tokens</div><div><b>Renounced</b>Ownership</div></div>
+<p><a href="https://www.nativecoinbnb.com/">Project site and token details</a></p></article>
+
+<article class="card" data-coin="Totakeke"><h3>Totakeke</h3><p class="tag">His second CTO</p>
+<p>He introduced Totakeke as the twin brother of Cheems, the much-loved meme dog. Other chains had their meme siblings, so why not BNB?</p>
+<p>He stayed on it. Four.meme crowned it Meme World Cup champion, and he says it went to 15M.</p>
+<p><a href="https://x.com/Favezy_/status/1942946985964679307">His early pitch</a> and <a href="https://x.com/four_meme_/status/1968299434112111066">the crown</a></p></article>
+
+<article class="card" data-coin="TST"><h3>TST</h3><p class="tag">February 2025</p>
+<p>It began as a test token in a BNB Chain tutorial video. Traders spotted it, CZ said it was nothing official, and it kept climbing until Binance listed it.</p>
+<p>Favezy calls it the life-changing win. <a href="https://cointelegraph.com/news/binance-co-founder-token-listing-criteria-insider-trading">How TST happened</a></p></article>
+
+<article class="card" data-coin="Achi"><h3>Achi</h3><p class="tag">Late 2023</p>
+<p>Achi is the dog in the pink hat behind dogwifhat. Favezy says he co-founded an Achi project and ran it to 35M, made six figures, then lost a good chunk of it.</p></article>
+
+<article class="card" data-coin="Charlie"><h3>First CTO and Charlie</h3><p class="tag">Learning the game</p>
+<p>A CTO is a community takeover, where holders pick up a token and drive it themselves. His first went to 500K. Charlie came next and made him five figures.</p></article>
+</section>
+
+<section id="game"><h2>Challenge Favezy</h2>
+<p>X and O is his favourite game. You’re X.</p>
+<div class="board" aria-label="X and O board"></div>
+<p id="msg" role="status"></p><p id="score"></p>
+<div class="handles"><button id="again">Play again</button></div></section>
+<section id="community"><h2>Community</h2>
+<div class="pair">
+<div class="card"><h3>Favezy’s journal</h3><p>Follow what he is watching and thinking. <a href="https://x.com/favezy">On X</a> or <a href="https://t.me/favezyjournal">on Telegram</a></p></div>
+<div class="card"><h3>The inner cabal</h3><p>His private circle. It costs $10k to join and is not open right now. Don’t pay anyone offering you a spot.</p></div>
+<div class="card"><h3>December giveaways</h3><p>Football score predictions, Snap prizes and 1k USD categories for real effort.</p></div>
+<div class="card"><h3>Game nights</h3><p>Call of Duty Mobile tournaments, including a free-entry one with a 2M prize pool. <a href="https://x.com/favezy/status/2134587744919629826">See the post</a></p></div>
+</div></section>
+<section id="wall" hidden><h2>From the community</h2><div class="pair"></div></section>
+<section id="verify"><h2>Is it really Favezy?</h2><div class="card">
+<p>Check the handle letter by letter:</p>
+<p><a href="https://x.com/favezy">X: @favezy</a><br><a href="https://t.me/favezyjournal">Telegram: @favezyjournal</a><br><a href="https://www.snapchat.com/add/favezy1">Snap: favezy1</a></p>
+<p>Be careful with DMs offering a cabal spot or asking for money. Never share a private key or seed phrase. For the $NATIVE contract, check his X bio.</p></div></section>
+<footer>Made by <a href="https://x.com/jaysgon3wild">Jaysgon3wild</a> for Favezy. Memecoins are risky, and nothing here is financial advice.</footer>
+</div>
+<nav aria-label="Sections"><a href="#top">Top</a><a href="#about">About</a><a href="#coins">Coins</a><a href="#game">X and O</a><a href="#community">Community</a></nav>
+<script>
+const coins=[...document.querySelectorAll('[data-coin]')],tabs=document.querySelector('.tabs');
+function pick(n){coins.forEach((c,i)=>c.hidden=i!==n);[...tabs.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n))}
+coins.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c.dataset.coin==='Charlie'?'Early CTOs':c.dataset.coin;b.onclick=()=>pick(i);tabs.append(b)});
+pick(0);
+// Community wall: add real posts only, as ['their words','@handle','post link']
+const posts=[
+['I won the last giveaway. Thanks so much once again','@nuholaF','https://x.com/nuholaF/status/2134776064119357711'],
+['Thank you Santa @favezy You made my weekend','@osamaematon','https://x.com/osamaematon/status/2134313364712988815'],
+['Seeing someone like Favezy do something like this is genuinely inspiring','@GrandeeOfDeFi','https://x.com/GrandeeOfDeFi/status/2134559430553342337'],
+['Success is one thing. Bringing others along is another.','@hackvenz','https://x.com/hackvenz/status/2135016447181029601']
+];
+posts.forEach(([q,h,u])=>{const d=document.createElement('div'),p=document.createElement('p'),a=document.createElement('a');d.className='card';p.textContent='“'+q+'”';a.href=u;a.textContent=h;d.append(p,a);document.querySelector('#wall .pair').append(d)});
+document.getElementById('wall').hidden=!posts.length;
+// Comeback animation: plays once; skipped for reduced motion
+const line=document.querySelector('.line');
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  line.classList.add('anim');
+  [0,.4,.8,1.8,2.3,2.7,3.1,3.5,3.9].forEach((t,i)=>line.children[i].style.setProperty('--d',t+'s'));
+  new IntersectionObserver(([e],o)=>{if(e.isIntersecting){line.classList.add('play');o.disconnect()}},{threshold:.15}).observe(line);
+}
+// Each stop jumps to its part of the page
+const go=['about','about','about','Achi','Charlie','Charlie','TST','totakeke','$NATIVE'];
+[...line.children].forEach((d,i)=>{
+  d.open=true;
+  const t=go[i],n=coins.findIndex(c=>c.dataset.coin===t),head=d.querySelector('summary');
+  head.append(' ›');
+  d.onclick=e=>{
+    e.preventDefault();
+    if(n>=0)pick(n);
+    document.getElementById(n>=0?'coins':t).scrollIntoView();
+  };
+});
+// Scroll bar and reveals
+const bar=document.createElement('div');bar.id='bar';document.body.append(bar);
+addEventListener('scroll',()=>bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`,{passive:true});
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}));
+  document.querySelectorAll('h2,.ch,#wall .card,#community .card,#verify .card').forEach(el=>{el.classList.add('rise');io.observe(el)});
+}
+// X and O: the computer wins or blocks when it can, and sometimes slips so it can be beaten
+const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+// Unbeatable O: full search, then prefers moves that leave X the most ways to go wrong
+const won=(b,m)=>L.some(l=>l.every(i=>b[i]===m));
+const open_=b=>b.map((v,j)=>v?-1:j).filter(j=>j>=0);
+function val(b,m){
+  const p=m==='O'?'X':'O';
+  if(won(b,p))return -(1+open_(b).length);
+  const f=open_(b);if(!f.length)return 0;
+  return Math.max(...f.map(j=>{b[j]=m;const v=-val(b,p);b[j]='';return v}));
+}
+function best(b){
+  return open_(b).map(j=>{
+    b[j]='O';const v=-val(b,'X');
+    const traps=won(b,'O')?0:open_(b).filter(k=>{b[k]='X';const r=val(b,'O')>0;b[k]='';return r}).length/(open_(b).length||1);
+    b[j]='';return {j,s:v*10+traps};
+  }).sort((a,c)=>c.s-a.s)[0].j;
+}
+const board=document.querySelector('.board'),msg=document.getElementById('msg'),score=document.getElementById('score');
+let g,over,busy,timer,you=0,cpu=0,draws=0;
+const cells=[...Array(9)].map((_,i)=>{const b=document.createElement('button');b.onclick=()=>turn(i);board.append(b);return b});
+function end(){
+  const w=L.find(l=>g[l[0]]&&l.every(i=>g[i]===g[l[0]]));
+  if(!w&&g.includes(''))return false;
+  over=true;
+  if(w){w.forEach(i=>cells[i].classList.add('win'));g[w[0]]==='X'?(you++,msg.textContent='You beat Favezy’s side!'):(cpu++,msg.textContent='Favezy’s side wins. Run it back?')}
+  else{draws++;msg.textContent='A draw. You can’t get past him.'}
+  tally();return true;
+}
+function tally(){score.textContent=`You ${you}, Favezy ${cpu}, draws ${draws}`}
+function put(i,m){g[i]=m;cells[i].textContent=m;cells[i].classList.toggle('o',m==='O');cells[i].setAttribute('aria-label',`Square ${i+1}, ${m}`)}
+function turn(i){
+  if(over||busy||g[i])return;
+  put(i,'X');if(end())return;
+  busy=true;msg.textContent='Favezy’s side is thinking…';
+  timer=setTimeout(()=>{
+    put(best(g),'O');busy=false;msg.textContent='Your move.';end();
+  },450);
+}
+function reset(){clearTimeout(timer);g=Array(9).fill('');over=busy=false;cells.forEach((c,i)=>{c.textContent='';c.className='';c.setAttribute('aria-label',`Square ${i+1}, empty`)});msg.textContent='Your move.'}
+document.getElementById('again').onclick=reset;reset();tally();
+</script>
+</body>
+</html>
